@@ -1,27 +1,45 @@
-# 💫 About Me:
-🔭 I’m currently building AI/ML solutions, dashboards, and scalable web applications  
-👯 I’m looking to collaborate on Machine Learning, data-driven systems, and AI products  
-⚡ Fun fact: I enjoy converting complex ideas into simple, working tech solutions 🚀
+# Hi, I'm Kuldip Mahale 👋
 
+### Full Stack AI Engineer — I build end-to-end LLM applications
 
+AI agents · RAG pipelines · FastAPI backends · React frontends · AWS & Docker deployments
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kuldip_mahale) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kuldipmahale2001@gmail.com) 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=%white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=plastic&logo=php&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi) ![OpenAPI Specification](https://img.shields.io/badge/openapiinitiative-%23000000.svg?style=plastic&logo=openapiinitiative&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=plastic&logo=powershell&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=plastic&logo=powerbi&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=plastic&logo=plotly&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=plastic&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=plastic&logo=opencv&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=plastic&logo=render&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Kuldip8975&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Kuldip8975&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Kuldip8975&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Kuldip8975&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://kuldip-portfolio-inky.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kuldip-mahale-ab3a45240)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kuldipmahale2001@gmail.com)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Kuldip8975&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 Featured Projects
+
+### 🤖 [HCPilot AI](https://github.com/Kuldip8975/HCPilot-AI) — AI-Powered CRM for Pharma Sales Reps · [Live](https://hcpilot-frontend.pages.dev/)
+Multi-agent LLM system (LangGraph, 7 tools) with a 100+ case tool-routing eval harness, per-user scoped RAG, a priority-ranking engine, route optimization, and a standalone MCP server exposing CRM actions as JWT-authenticated tools.
+`React` `Redux` `FastAPI` `PostgreSQL` `LangGraph` `Groq` `MCP` `Docker` `AWS EC2/RDS` `GitHub Actions`
+
+### 🏭 [FoundryOS AI](https://github.com/Kuldip8975/foundryos-ai) — Manufacturing Intelligence & Workflow Automation · [Live](https://foundryos-egf.pages.dev/)
+Production KPI dashboard, AI shift-reporting engine grounded in measured data, and a controlled AI workflow agent with allowlisted tools, RBAC, human approval and audit trails.
+`React` `Vite` `FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic` `Gemini`
+
+### 🔎 [QNIX](https://github.com/Kuldip8975/Qnix) — Enterprise AI Research & Discovery Agent · [Live](https://f8043484.qnix.pages.dev/)
+Multi-stage research agent with RAG (FAISS + Gemini Embedding 001), contradiction detection and source-cited conclusions, deployed with health checks and rate limiting.
+`React` `FastAPI` `PostgreSQL` `FAISS` `RAG` `Groq` `AWS Elastic Beanstalk` `Cloudflare Workers`
+
+---
+
+## 🧠 Tech Stack
+
+**AI & LLMs:** Claude API · OpenAI API · Groq · Gemini · LangGraph · RAG · FAISS · MCP · Multi-Agent Systems
+**Backend:** Python · FastAPI · REST APIs · SQLAlchemy · Alembic · PostgreSQL · MySQL · MongoDB · Supabase
+**Frontend:** React · Redux · Vite · JavaScript · HTML5 · CSS3
+**Cloud & DevOps:** AWS (EC2, RDS, Elastic Beanstalk) · Docker · GitHub Actions · Cloudflare
+**ML:** Scikit-learn · XGBoost · Random Forest · Pandas · NumPy
+
+---
+
+## 💼 Experience
+
+- **AI Intern** — Astraeus Next Gen Pvt. Ltd. (May–Aug 2026): integrated LLM conversational AI (OpenAI, Claude APIs) into a production security platform
+- **AI/ML Intern** — Infosys Springboard (Sept–Nov 2025): end-to-end ML pipeline, 90% F1-score
+- **Web Developer Intern** — anAccord Web World (Jun–Aug 2023)
+
+🎓 B.Tech, Artificial Intelligence & Machine Learning — R.C. Patel Institute of Technology (2024–2027)
